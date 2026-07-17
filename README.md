@@ -17,13 +17,23 @@
 
 ## 🛠️ Tech Stack
 
-**Cloud (AWS):** EC2, S3, IAM, VPC, ALB, ASG, DynamoDB, SNS, CloudWatch, Route 53
+#### Languages & Scripting
+[![Skills](https://skillicons.dev/icons?i=python,bash,linux)](https://skillicons.dev)
 
-**CI/CD & Automation:** Jenkins, Git, Ansible, Bash, Python (Boto3)
+#### Cloud — AWS
+![EC2](https://img.shields.io/badge/EC2-FF9900?style=for-the-badge&logo=amazonec2&logoColor=white)
+![S3](https://img.shields.io/badge/S3-569A31?style=for-the-badge&logo=amazons3&logoColor=white)
+![IAM](https://img.shields.io/badge/IAM-DD344C?style=for-the-badge&logo=amazoniam&logoColor=white)
+![VPC](https://img.shields.io/badge/VPC-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white)
+![CloudWatch](https://img.shields.io/badge/CloudWatch-FF4F8B?style=for-the-badge&logo=amazoncloudwatch&logoColor=white)
+![Route53](https://img.shields.io/badge/Route53-8C4FFF?style=for-the-badge&logo=amazonroute53&logoColor=white)
+![DynamoDB](https://img.shields.io/badge/DynamoDB-4053D6?style=for-the-badge&logo=amazondynamodb&logoColor=white)
 
-**Containers:** Docker, Docker Swarm
+#### CI/CD & Automation
+[![Skills](https://skillicons.dev/icons?i=jenkins,git,github,ansible)](https://skillicons.dev)
 
-**OS & Networking:** Linux Administration, Networking Fundamentals
+#### Containers & Orchestration
+[![Skills](https://skillicons.dev/icons?i=docker)](https://skillicons.dev)
 
 ## 🚀 Featured Projects
 
